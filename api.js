@@ -2,7 +2,7 @@ import express from "express"
 import fs from "fs"
 
 const app=express();
-const PORT=3000;
+const PORT = process.env.PORT || 3000;
 app.get("/",(req,res)=>{
     res.send("Hello, to view customers go to /customers");
 })
