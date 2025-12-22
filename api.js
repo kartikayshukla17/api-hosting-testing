@@ -4,9 +4,9 @@ import fs from "fs"
 const app=express();
 const PORT = process.env.PORT || 3000;
 app.get("/",(req,res)=>{
-    res.send("Hello, to view customers go to /customers");
+    res.send("Hello, to view patients go to /patients");
 })
-app.get("/customers",(req,res)=>{
+app.get("/patients",(req,res)=>{
     fs.readFile("./customers.json",'utf8',(err,data)=>{
         if(err){
             res.status(400).json({error: "something went wrong"})
